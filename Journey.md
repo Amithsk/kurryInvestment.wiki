@@ -4,3 +4,8 @@ https://stackoverflow.com/questions/36106712/how-can-i-limit-iterations-of-a-loo
 
 SQlite table creation
 https://stackoverflow.com/questions/4042848/error-in-near-autoincrement
+
+Sqlite column auto increment
+https://stackoverflow.com/questions/41939066/python-sqlite-create-id-integer-primary-key-autoincrement
+I was providing Null,but need to provide None
+ 
