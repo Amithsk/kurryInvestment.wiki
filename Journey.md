@@ -8,4 +8,8 @@ https://stackoverflow.com/questions/4042848/error-in-near-autoincrement
 Sqlite column auto increment
 https://stackoverflow.com/questions/41939066/python-sqlite-create-id-integer-primary-key-autoincrement
 I was providing Null,but need to provide None
+
+
+How to perform delta update in sqlite
+https://stackoverflow.com/questions/4580368/how-can-i-diff-2-sqlite-files
  
