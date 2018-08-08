@@ -12,4 +12,7 @@ I was providing Null,but need to provide None
 
 How to perform delta update in sqlite
 https://stackoverflow.com/questions/2440147/how-to-check-the-existence-of-a-row-in-sqlite-with-python
+
+How to check the parameter length
+https://stackoverflow.com/questions/33073652/check-the-number-of-parameters-passed-in-python-function
  
