@@ -11,5 +11,5 @@ I was providing Null,but need to provide None
 
 
 How to perform delta update in sqlite
-https://stackoverflow.com/questions/4580368/how-can-i-diff-2-sqlite-files
+https://stackoverflow.com/questions/2440147/how-to-check-the-existence-of-a-row-in-sqlite-with-python
  
