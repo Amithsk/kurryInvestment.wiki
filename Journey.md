@@ -15,4 +15,7 @@ https://stackoverflow.com/questions/2440147/how-to-check-the-existence-of-a-row-
 
 How to check the parameter length
 https://stackoverflow.com/questions/33073652/check-the-number-of-parameters-passed-in-python-function
+
+Function argument issue
+https://stackoverflow.com/questions/28220691/python-execute-takes-exactly-2-arguments-3-given
  
